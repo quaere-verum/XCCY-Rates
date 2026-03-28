@@ -3,6 +3,8 @@
 `xccy-swap` is a numpy-first framework for pricing, hedging, and PnL explain of
 cross-currency swaps under a simple multi-curve setup.
 
+![Hedged XCCY swap PnL attribution](examples/output/hedge_xccy_swap_attribution.png)
+
 The repo is intentionally focused on one desk-style workflow:
 
 1. build domestic and foreign discount/projection curves from market quotes
